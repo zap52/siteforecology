@@ -1,0 +1,317 @@
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>Проект: Чистый воздух</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css">
+</head>
+<body>
+  
+  
+    <header class="header">
+      <h2 style="color:white; margin-left:20px;">Наши новости</h2>
+    </header>
+  
+    <div class="burger-menu">
+    <input id="menu-toggle" type="checkbox" />
+    <label class="menu-btn" for="menu-toggle">
+    <span></span>
+    </label>
+
+    <ul class="menubox">
+   	<li><a class="menu-item" href="index.html">Главная</a></li>
+		  	<li><a class="menu-item" href="about-us.html">Про нас</a></li>
+		  	<li><a class="menu-item" href="target.html">Наши цели</a></li>
+	  		<li><a class="menu-item" href="news.html">Наши новости</a></li>
+    </ul>
+      
+      
+   <div class="container1">
+        <img src="images/News-img.jpg" alt="Описание изображения" class="background-image">
+        <div class="content">
+          <h1>Наши новости:</h1> 
+          <p style="color:wnite;">Держитесь в курсе событий!</p>
+        </div>
+    </div>
+      
+    <div class="container hidden">
+    <div class="white-news-block">
+        <h2 class="title">
+            <a style="color:green;font-size:40px;font-weight:bold;">⠀/ </a>Наши новости:
+        </h2>
+        <img src="images/news-card-img.png" alt="Новостное изображение" style="width:100%; height:auto; margin-bottom:5px;">
+        <p class="text-ns-block" style="margin-bottom:5px;" >Мы написали десяти заводам с вопросами про их отношение к эко-тематике...</p>
+        <a href="one-news.html" style="color:green; text-decoration:none; margin-left:20px;">Читать далее</a>
+    </div>
+</div>
+         
+   <footer class="footer"><a style="color:white;margin-top:8px;">Created by. Titov Timofey    <a href="https://t.me/Vektor_Xcc" >
+   <img src="images/Tg.png"  width="32" height="32"></a></a></footer>
+      
+      
+      
+     
+      
+        
+      <style>
+body {
+  margin: 0;
+  background:whitek;
+  box-sizing: border-box;
+  max-width:100%;
+  overflow-x: hidden;
+}
+
+      
+.header {
+  display: flex;
+  margin:0;
+  justify-content: space-between;
+  background-color: green;
+  padding:5px;
+  margin-bottom:-22px;
+  wigth:100%;
+}
+
+      
+.menu-btn{
+  display: flex;
+  align-items: center;
+  position: absolute;
+  top: 25px;
+  right:25px;
+  width: 26px;
+  height: 26px;
+  cursor: pointer;
+  z-index: 1;
+}
+
+      
+.menu-btn > span,
+.menu-btn > span::before,
+.menu-btn > span::after {
+  display: block;
+  position: absolute;
+  width: 100%;
+  height: 2px;
+  background-color: white;
+  transition-duration: .25s;
+}
+        
+.menu-btn > span::before {
+  content: '';
+  top: -8px;
+}
+.menu-btn > span::after {
+  content: '';
+  top: 8px;
+}
+
+.menubox{
+  display: block;
+  position: fixed;
+  visibility: hidden;
+  top: 0;
+  left: -100%;
+  width: 300px;
+  height: 100%;
+  margin: 0;
+  padding: 80px 0;
+  list-style: none;
+  background-color: white;
+  box-shadow: 1px 0px 6px rgba(0, 0, 0, .2);
+  transition-duration: .25s;
+  z-index:99999;
+}
+
+.menu-item {
+  display: block;
+  padding: 12px 24px;
+  color:  green;
+  font-family: 'Roboto', sans-serif;
+  font-size: 20px;
+  font-weight: 600;
+  text-decoration: none;
+  transition-duration: .25s;
+}
+.menu-item:hover {
+  background-color: #CFD8DC;
+}
+
+#menu-toggle{
+  opacity: 0;
+}
+
+#menu-toggle:checked ~ .menu-btn > span{
+  transform: rotate(45deg);
+}
+      
+#menu-toggle:checked ~ .menu-btn > span::before{
+  top: 0;
+  transform: rotate(0);
+}
+      
+#menu-toggle:checked ~ .menu-btn > span::after{
+  top: 0;
+  transform: rotate(90deg);
+}
+      
+#menu-toggle:checked ~ .menubox{
+  visibility: visible;
+  left: 0;
+}
+      
+       
+.container1 {
+  position: relative;
+  overflow: hidden;
+  display:block;
+  top:0px;
+  margin-right:0px;
+}
+      
+            
+.container {
+  position: relative;
+  overflow: hidden;
+  display:block;
+  top:0px;
+  padding:0;
+}
+      
+      
+.background-image {
+  display:block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0;
+  animation: fadeIn 2.5s forwards; 
+}
+
+      
+@keyframes fadeIn {
+    to {
+        opacity: 1;
+    }
+}
+
+      
+.content {
+  position: absolute;
+  top: 54%;
+  left: 60%;
+  transform: translate(-50%, -50%);
+  text-align: right;
+  color: white;
+  padding-right:55px;
+}
+      
+    
+h1 {
+  font-size: 2.5em;
+  white-space: nowrap;
+}
+
+      
+p {
+  font-size: 1em; 
+}
+      
+      
+.section {
+    padding: 20px;
+}
+
+.white-bg {
+    background-color: white;
+}
+
+.light-gray-bg {
+    background-color: #f7f7f7; 
+}
+
+h2, h3 {
+    color: #333; 
+}
+
+p1 {
+    color: #555; 
+}
+
+ul {
+    padding-left: 20px;
+    list-style-type: none;
+}
+       
+li {
+  margin:10px;
+}
+.hidden {
+  opacity: 0;
+  transform: translateY(20px); 
+  transition: opacity 1.0s ease-out, transform 1.0s ease-out; 
+}
+
+      
+.visible {
+  opacity: 1;
+  transform: translateY(0); 
+}
+      
+.white-news-block{
+  background-color: white; 
+  padding: 20px;
+  margin-left:20px;
+  width: 100%; 
+  position: relative; 
+  margin:0;
+  padding:0;
+  height:450px;
+}
+     
+.text-ns-block{
+  position:center;
+  margin-left:20px;
+}
+        
+.footer{
+  display: flex;
+  margin:0;
+  justify-content: space-between;
+  background-color: green;
+  padding:16px;
+}
+      
+      </style>
+      
+      
+ <script>
+document.addEventListener("DOMContentLoaded", function() {
+    const elements = document.querySelectorAll('.hidden');
+
+    const options = {
+        root: null, 
+        rootMargin: '0px',
+        threshold: 0.2 
+    };
+
+    const observer = new IntersectionObserver((entries, observer) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                entry.target.classList.add('visible');
+                observer.unobserve(entry.target); 
+            }
+        });
+    }, options);
+
+    elements.forEach(element => {
+        observer.observe(element);
+    });
+});
+</script>
+        
+ 
+</body>
+</html>
+
+

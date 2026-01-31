@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Новости</title>
+</head>
+<body>
+  
+  <header class="header">
+      <h2 style="color:white; margin-left:20px;">Наши новости</h2>
+    </header>
+  
+    <div class="burger-menu">
+    <input id="menu-toggle" type="checkbox" />
+    <label class="menu-btn" for="menu-toggle">
+    <span></span>
+    </label>
+
+    <ul class="menubox">
+   	<li><a class="menu-item" href="index.html">Главная</a></li>
+		  	<li><a class="menu-item" href="about-us.html">Про нас</a></li>
+		  	<li><a class="menu-item" href="target.html">Наши цели</a></li>
+	  		<li><a class="menu-item" href="news.html">Наши новости</a></li>
+    </ul>
+
+<div class="container hidden">
+    <img src="images/News-card-img.png" alt="Заставка новости" class="news-image">
+    <h1>Установка фильтров на заводах</h1>
+    <p class="nidden">Недавно мы обратились к десяти заводам с просьбой ответить на вопрос о том, согласны ли они установить фильтры на своих производственных мощностях. Мы считаем, что установка таких фильтров является важным шагом к улучшению экологической ситуации и снижению вредных выбросов в атмосферу.</p>
+    
+    <p class="nidden">Фильтры помогут не только улучшить качество воздуха в окружающей среде, но и соответствовать современным стандартам экологической безопасности. Мы понимаем, что такое решение требует дополнительных инвестиций и времени на внедрение, поэтому мы готовы оказать поддержку и помощь в этом процессе.</p>
+
+    <p class="nidden">На данный момент мы ждем ответов от заводов и надеемся на положительное решение. Важно, чтобы все участники производственного процесса осознали свою ответственность перед обществом и природой. Мы уверены, что совместными усилиями мы сможем добиться значительных результатов в области охраны окружающей среды.</p>
+
+    <p class="nidden">Следите за нашими новостями, и мы обязательно сообщим о результатах нашего запроса. Наша команда продолжает работать над тем, чтобы сделать производство более экологически чистым и безопасным для будущих поколений.</p>
+</div>
+
+      <footer class="footer"><a style="color:white;margin-top:8px;">Created by. Titov Timofey    <a href="https://t.me/Vektor_Xcc" >
+   <img src="images/Tg.png"  width="32" height="32"></a></a></footer>
+      
+  
+  
+    <style>
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  margin: 0;
+  padding: 0;
+ }
+      
+.container {
+  max-width: 800px;
+  margin: 20px auto;
+  padding: 20px;
+  background-color: #f9f9f9;
+  border-radius: 5px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+      
+.news-image {
+  width: 100%;
+  height: auto;
+  border-radius: 5px;
+}
+      
+h1 {
+  color: #333;
+}
+      
+p {
+  color: dark-grey;
+}
+      
+     
+.header {
+  display: flex;
+  margin:0;
+  justify-content: space-between;
+  background-color: green;
+  padding:0px;
+  margin-bottom:-22px;
+  wigth:100%;
+}
+
+      
+.menu-btn{
+  display: flex;
+  align-items: center;
+  position: absolute;
+  top: 25px;
+  right:25px;
+  width: 26px;
+  height: 26px;
+  cursor: pointer;
+  z-index: 1;
+}
+
+      
+.menu-btn > span,
+.menu-btn > span::before,
+.menu-btn > span::after {
+  display: block;
+  position: absolute;
+  width: 100%;
+  height: 2px;
+  background-color: white;
+  transition-duration: .25s;
+}
+        
+.menu-btn > span::before {
+  content: '';
+  top: -8px;
+}
+.menu-btn > span::after {
+  content: '';
+  top: 8px;
+}
+
+.menubox{
+  display: block;
+  position: fixed;
+  visibility: hidden;
+  top: 0;
+  left: -100%;
+  width: 300px;
+  height: 100%;
+  margin: 0;
+  padding: 80px 0;
+  list-style: none;
+  background-color: white;
+  box-shadow: 1px 0px 6px rgba(0, 0, 0, .2);
+  transition-duration: .25s;
+  z-index:99999;
+}
+
+.menu-item {
+  display: block;
+  padding: 12px 24px;
+  color:  green;
+  font-family: 'Roboto', sans-serif;
+  font-size: 20px;
+  font-weight: 600;
+  text-decoration: none;
+  transition-duration: .25s;
+}
+.menu-item:hover {
+  background-color: #CFD8DC;
+}
+
+#menu-toggle{
+  opacity: 0;
+}
+
+#menu-toggle:checked ~ .menu-btn > span{
+  transform: rotate(45deg);
+}
+      
+#menu-toggle:checked ~ .menu-btn > span::before{
+  top: 0;
+  transform: rotate(0);
+}
+      
+#menu-toggle:checked ~ .menu-btn > span::after{
+  top: 0;
+  transform: rotate(90deg);
+}
+      
+#menu-toggle:checked ~ .menubox{
+  visibility: visible;
+  left: 0;
+}
+      
+.footer{
+  display: flex;
+  margin:0;
+  justify-content: space-between;
+  background-color: green;
+  padding:16px;
+}
+      
+.hidden {
+  opacity: 0;
+  transform: translateY(20px); 
+  transition: opacity 1.0s ease-out, transform 1.0s ease-out; 
+}
+
+      
+.visible {
+  opacity: 1;
+  transform: translateY(0); 
+}     
+    </style>
+      
+   <script>
+document.addEventListener("DOMContentLoaded", function() {
+    const elements = document.querySelectorAll('.hidden');
+
+    const options = {
+        root: null, 
+        rootMargin: '0px',
+        threshold: 0.2 
+    };
+
+    const observer = new IntersectionObserver((entries, observer) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                entry.target.classList.add('visible');
+                observer.unobserve(entry.target); 
+            }
+        });
+    }, options);
+
+    elements.forEach(element => {
+        observer.observe(element);
+    });
+});
+</script>
+</body>
+</html>

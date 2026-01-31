@@ -1,0 +1,316 @@
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>Проект: Чистый воздух</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css">
+</head>
+<body>
+  
+  
+    <header class="header">
+      <h2 style="color:white; margin-left:20px;">Про нас</h2>
+    </header>
+  
+    <div class="burger-menu">
+    <input id="menu-toggle" type="checkbox" />
+    <label class="menu-btn" for="menu-toggle">
+    <span></span>
+    </label>
+
+    <ul class="menubox">
+   	<li><a class="menu-item" href="index.html">Главная</a></li>
+		  	<li><a class="menu-item" href="about-us.html">Про нас</a></li>
+		  	<li><a class="menu-item" href="target.html">Наши цели</a></li>
+	  		<li><a class="menu-item" href="news.html">Наши новости</a></li>
+    </ul>
+      
+      
+   <div class="container1">
+        <img src="images/About-us.jpg" alt="Описание изображения" class="background-image">
+        <div class="content">
+          <h1>Про нас:</h1> 
+          <p style="color:wnite;">Узнайте наш проект ближе!</p>
+        </div>
+    </div>
+      
+      
+    <div class="container">
+        <section class="section white-bg hidden">
+            <h2><a style="color:green;font-size:30px;font-weight:bold;">/ </a>О нас</h2>
+            <p1>Добро пожаловать на наш сайт, посвященный проблеме загрязнения воздуха. Мы — команда энтузиастов и профессионалов, объединенных общей целью: информировать общественность о состоянии воздуха и его влиянии на здоровье и окружающую среду.</p>
+        </section>
+
+        <section class="section light-gray-bg hidden">
+            <h3><a style="color:green;font-size:30px;font-weight:bold;">/ </a>Наша миссия</h3>
+            <p1>Наша миссия заключается в том, чтобы повысить осведомленность о загрязнении воздуха и его последствиях для здоровья человека и экосистемы. Мы стремимся предоставить доступную информацию о качестве воздуха, источниках загрязнения и возможных решениях этой важной проблемы.</p>
+        </section>
+
+        <section class="section white-bg hidden">
+            <h3>Что мы делаем<a style="color:green;font-size:20px;font-weight:bold;"> ? </a></h3>
+            <ul>
+                <li><strong>Мониторинг качества воздуха:</strong> Мы собираем и анализируем данные о качестве воздуха из различных источников, включая станции мониторинга, научные исследования и собственные инициативы.</li>
+                <li><strong>Образование и просвещение:</strong> Мы проводим семинары, вебинары и образовательные мероприятия, чтобы помочь людям понять, как загрязнение воздуха влияет на здоровье и что они могут сделать для его улучшения.</li>
+                <li><strong>Исследования:</strong> Мы поддерживаем научные исследования в области экологии и здравоохранения, чтобы выявить новые факторы, влияющие на качество воздуха, и разработать эффективные стратегии борьбы с загрязнением.</li>
+                <li><strong>Сообщество:</strong> Мы создаем платформу для взаимодействия между гражданами, экологами, учеными и политиками. Вместе мы можем разрабатывать и внедрять решения для улучшения качества воздуха в наших городах.</li>
+            </ul>
+        </section>
+
+        <section class="section light-gray-bg hidden">
+            <h3>Почему это важно<a style="color:green;font-size:20px;font-weight:bold;"> ? </a></h3>
+            <p1>Загрязнение воздуха — одна из самых серьезных экологических проблем нашего времени. Оно приводит к множеству заболеваний, снижению качества жизни и негативному воздействию на климат. Каждый из нас может внести свой вклад в решение этой проблемы, начиная с простых шагов по улучшению качества воздуха в своем окружении.</p>
+        </section>
+
+        <section class="section white-bg hidden">
+            <h3><a style="color:green;font-size:30px;font-weight:bold;">/ </a>Присоединяйтесь к нам</h3>
+            <p1>Мы приглашаем вас присоединиться к нашей инициативе! Следите за нашими обновлениями, участвуйте в наших мероприятиях и делитесь информацией с друзьями и семьей. Вместе мы можем сделать мир чище и безопаснее для будущих поколений.</p>
+        </section>
+    </div>
+      
+      
+    <footer class="footer"><a style="color:white;margin-top:8px;">Created by. Titov Timofey    <a href="https://t.me/Vektor_Xcc" >
+   <img src="images/Tg.png"  width="32" height="32"></a></a></footer>
+      
+      
+      
+      
+      <style>
+body {
+  margin: 0;
+  background:whitek;
+  box-sizing: border-box;
+  max-width:100%;
+  overflow-x: hidden;
+}
+
+      
+.header {
+  display: flex;
+  margin:0;
+  justify-content: space-between;
+  background-color: green;
+  padding:5px;
+  margin-bottom:-22px;
+  wigth:100%;
+}
+
+      
+.menu-btn{
+  display: flex;
+  align-items: center;
+  position: absolute;
+  top: 25px;
+  right:25px;
+  width: 26px;
+  height: 26px;
+  cursor: pointer;
+  z-index: 1;
+}
+
+      
+.menu-btn > span,
+.menu-btn > span::before,
+.menu-btn > span::after {
+  display: block;
+  position: absolute;
+  width: 100%;
+  height: 2px;
+  background-color: white;
+  transition-duration: .25s;
+}
+        
+.menu-btn > span::before {
+  content: '';
+  top: -8px;
+}
+.menu-btn > span::after {
+  content: '';
+  top: 8px;
+}
+
+.menubox{
+  display: block;
+  position: fixed;
+  visibility: hidden;
+  top: 0;
+  left: -100%;
+  width: 300px;
+  height: 100%;
+  margin: 0;
+  padding: 80px 0;
+  list-style: none;
+  background-color: white;
+  box-shadow: 1px 0px 6px rgba(0, 0, 0, .2);
+  transition-duration: .25s;
+  z-index:99999;
+}
+
+.menu-item {
+  display: block;
+  padding: 12px 24px;
+  color:  green;
+  font-family: 'Roboto', sans-serif;
+  font-size: 20px;
+  font-weight: 600;
+  text-decoration: none;
+  transition-duration: .25s;
+}
+.menu-item:hover {
+  background-color: #CFD8DC;
+}
+
+#menu-toggle{
+  opacity: 0;
+}
+
+#menu-toggle:checked ~ .menu-btn > span{
+  transform: rotate(45deg);
+}
+      
+#menu-toggle:checked ~ .menu-btn > span::before{
+  top: 0;
+  transform: rotate(0);
+}
+      
+#menu-toggle:checked ~ .menu-btn > span::after{
+  top: 0;
+  transform: rotate(90deg);
+}
+      
+#menu-toggle:checked ~ .menubox{
+  visibility: visible;
+  left: 0;
+}
+      
+       
+.container1 {
+  position: relative;
+  overflow: hidden;
+  display:block;
+  top:0px;
+  margin-right:0px;
+}
+      
+            
+.container {
+  position: relative;
+  overflow: hidden;
+  display:block;
+  top:0px;
+  padding:0;
+}
+      
+      
+.background-image {
+  display:block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0;
+  animation: fadeIn 2.5s forwards; 
+}
+
+      
+@keyframes fadeIn {
+    to {
+        opacity: 1;
+    }
+}
+
+      
+.content {
+  position: absolute;
+  top: 52%;
+  left: 80%;
+  transform: translate(-50%, -50%);
+  text-align: right;
+  color: white;
+  padding-right:55px;
+}
+      
+    
+h1 {
+  font-size: 2.5em;
+  white-space: nowrap;
+}
+
+      
+p {
+  font-size: 1em; 
+}
+      
+      
+.section {
+    padding: 20px;
+}
+
+.white-bg {
+    background-color: white;
+}
+
+.light-gray-bg {
+    background-color: #f7f7f7; 
+}
+
+h2, h3 {
+    color: #333; 
+}
+
+p1 {
+    color: #555; 
+}
+
+ul {
+    list-style-type: disc;
+    padding-left: 20px;
+}
+      
+.hidden {
+  opacity: 0;
+  transform: translateY(20px); 
+  transition: opacity 1.0s ease-out, transform 1.0s ease-out; 
+}
+
+      
+.visible {
+  opacity: 1;
+  transform: translateY(0); 
+}
+      
+.footer{
+  display: flex;
+  margin:0;
+  justify-content: space-between;
+  background-color: green;
+  padding:16px;
+}
+      </style>
+      
+      
+ <script>
+document.addEventListener("DOMContentLoaded", function() {
+    const elements = document.querySelectorAll('.hidden');
+
+    const options = {
+        root: null, 
+        rootMargin: '0px',
+        threshold: 0.2 
+    };
+
+    const observer = new IntersectionObserver((entries, observer) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                entry.target.classList.add('visible');
+                observer.unobserve(entry.target); 
+            }
+        });
+    }, options);
+
+    elements.forEach(element => {
+        observer.observe(element);
+    });
+});
+</script>
+        
+ 
+</body>
+</html>
